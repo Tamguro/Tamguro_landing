@@ -6,11 +6,7 @@ import AppExperience from "@/components/sections/AppExperience";
 import ForEveryRole from "@/components/sections/ForEveryRole";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
-import {
-  SITE_DESCRIPTION,
-  SITE_NAME,
-  SITE_URL,
-} from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export default function Home() {
   const jsonLd = {

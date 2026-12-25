@@ -92,7 +92,9 @@ export default function Principles(): JSX.Element {
           <TileHeading
             eyebrow="매월 추가"
             title="교세특 워크북"
-            description={"워크북을 따라가면 교세특이 뚝딱,\n매월 추가되는 워크북"}
+            description={
+              "워크북을 따라가면 교세특이 뚝딱,\n매월 추가되는 워크북"
+            }
           />
           <div
             aria-hidden="true"
