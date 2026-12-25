@@ -1,0 +1,7 @@
+.next
+out
+build
+coverage
+artifacts
+public
+next-env.d.ts
