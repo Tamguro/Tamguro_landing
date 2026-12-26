@@ -16,11 +16,20 @@ function resolveSiteUrl(value: string | undefined): URL {
   }
 }
 
+// Vercel preview deployments fall back to their own host. Production still
+// fails the build when NEXT_PUBLIC_SITE_URL is missing.
+const PREVIEW_HOST =
+  process.env.VERCEL_ENV === "preview"
+    ? process.env.VERCEL_BRANCH_URL || process.env.VERCEL_URL
+    : undefined;
+
 export const SITE_NAME = "탐구로";
 export const SITE_TITLE = "탐구로 | 학종의 진짜 가치를 실현하다";
 export const SITE_DESCRIPTION =
   "학종 A to Z 자료 구독과 합격자 멘토링을 연결하는 학생부종합전형 실전 플랫폼입니다.";
-export const SITE_URL = resolveSiteUrl(process.env.NEXT_PUBLIC_SITE_URL);
+export const SITE_URL = resolveSiteUrl(
+  process.env.NEXT_PUBLIC_SITE_URL || PREVIEW_HOST,
+);
 export const SITE_LOCALE = "ko_KR";
 export const SITE_COLORS = {
   canvas: "#ffffff",
