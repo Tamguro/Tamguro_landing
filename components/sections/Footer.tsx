@@ -8,7 +8,9 @@ export default function Footer(): JSX.Element {
           <span className="flex size-[24px] items-center justify-center rounded-[7px] bg-action-primary text-[10px] leading-none font-bold text-text-inverse">
             T<span className="text-accent">G</span>
           </span>
-          <span className="text-[15px] font-bold text-text-primary">탐구로</span>
+          <span className="text-[15px] font-bold text-text-primary">
+            탐구로
+          </span>
         </div>
 
         <div className="flex flex-col gap-[2px]">

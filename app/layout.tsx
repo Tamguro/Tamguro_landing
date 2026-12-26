@@ -94,7 +94,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ko" className="scroll-smooth">
-      <body className={`${plexSans.variable} ${plexSansKr.variable} font-sans antialiased`}>
+      <body
+        className={`${plexSans.variable} ${plexSansKr.variable} font-sans antialiased`}
+      >
         {children}
         <ToastProvider />
       </body>

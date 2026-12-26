@@ -6,19 +6,22 @@ const STEPS = [
     verb: "이해",
     label: "학종 A to Z",
     title: "학종 입시 자료 구독",
-    description: "학종입시개론·워크북·실무 노하우·학생부 케이스 스터디를 구독하세요.",
+    description:
+      "학종입시개론·워크북·실무 노하우·학생부 케이스 스터디를 구독하세요.",
   },
   {
     verb: "실행",
     label: "멘토링 중개",
     title: "합격자에게 직접 상담",
-    description: "직접 입시를 헤쳐간 멘토에게 합리적인 가격으로 컨설팅과 심층 탐구 도움을 받으세요.",
+    description:
+      "직접 입시를 헤쳐간 멘토에게 합리적인 가격으로 컨설팅과 심층 탐구 도움을 받으세요.",
   },
   {
     verb: "완성",
     label: "탐구로",
     title: "학종의 진짜 가치 실현",
-    description: "자료로 이해하고 경험으로 실행하며 학생만의 탐구 역량을 완성합니다.",
+    description:
+      "자료로 이해하고 경험으로 실행하며 학생만의 탐구 역량을 완성합니다.",
   },
 ];
 
@@ -44,8 +47,8 @@ export default function ForEveryRole(): JSX.Element {
             </h2>
           </div>
           <p className="max-w-[520px] text-[17px] leading-[1.6] text-text-inverse-muted md:text-[19px]">
-            혼자 읽고 끝나는 자료가 아니라, 직접 해본 사람과 함께
-            실행까지 이어지는 흐름입니다.
+            혼자 읽고 끝나는 자료가 아니라, 직접 해본 사람과 함께 실행까지
+            이어지는 흐름입니다.
           </p>
         </div>
 

@@ -118,7 +118,9 @@ export default function AppExperience(): JSX.Element {
       const target = Math.round(raw);
       if (Math.abs(raw - target) < 0.02) return;
       snapping = true;
-      snapTarget = Math.round(window.scrollY + rect.top + (target / LAST) * distance);
+      snapTarget = Math.round(
+        window.scrollY + rect.top + (target / LAST) * distance,
+      );
       snapGuard = window.setTimeout(releaseSnap, 1200);
       window.scrollTo({
         top: snapTarget,
